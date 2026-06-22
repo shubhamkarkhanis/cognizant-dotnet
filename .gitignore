@@ -1,0 +1,64 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Re]leases/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bin/
+obj/
+artifacts/
+
+# MSBuild and IDE Cache / User files
+.vs/
+.vscode/
+.idea/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.csproj.user
+*.pubxml.user
+*.pgc
+*.pgd
+*.rsp
+*.ruleset
+*.developerprofiles
+*.sln.docstates
+
+# NuGet Packages / Restore Cache
+*.nupkg
+**/packages/*
+!**/packages/build/
+project.assets.json
+*.nuget.g.props
+*.nuget.g.targets
+
+# Test Results & Coverage
+TestResults/
+*.trx
+*.coveralls.json
+*.coverage
+*.coveragexml
+
+# Crash Dumps & Diagnostic Logs
+*.dmp
+*.dump
+*.log
+
+# OS Cache and Temp files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project resources & workspace files
+DN5_0-Deepskilling-Handbook-DotNet-FSE-Angular.pdf
+DN - DotNet FSE Mandatory hands-on detail.xlsx
+*.code-workspace
+
