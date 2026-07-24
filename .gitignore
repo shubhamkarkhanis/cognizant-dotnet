@@ -62,3 +62,5 @@ DN5_0-Deepskilling-Handbook-DotNet-FSE-Angular.pdf
 DN - DotNet FSE Mandatory hands-on detail.xlsx
 *.code-workspace
 
+.venv
+scratch/**
